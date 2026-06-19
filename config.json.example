@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "log_level": "debug",
+  "retry_interval_minutes": 30,
+  "initial_wait_minutes": 30,
+  "max_retry_count": 5,
+  "clear_command": "#清空",
+  "status_command": "#队列状态",
+  "quota_error_patterns": [
+    "Something went wrong while processing your request",
+    "已达到 Token Plan 用量上限.*\\([0-9]+\\)",
+    "Token Plan.*用量上限"
+  ],
+  "intercept_on_error_categories": ["rate_limit_error", "quota_exhausted"],
+  "intercept_on_status_codes": [429, 402, 503],
+  "cron": {
+    "agent": "xiaoxiao",
+    "notify_to": "YOUR_FEISHU_OR_WECHAT_ID",
+    "interval_minutes": 30
+  }
+}

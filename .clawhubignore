@@ -1,0 +1,11 @@
+config.json
+retry_queue_*.json
+ai_replies_log.json
+debug_events.json
+plugin_debug.json
+recent_reply_cache.json
+sent_events_log.json
+logs/
+.git/
+*.pyc
+__pycache__/
